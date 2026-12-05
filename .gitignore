@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.venv/
+
+# Data that should not be redistributed
+data/fake_news_dataset.csv
+data/liar/
